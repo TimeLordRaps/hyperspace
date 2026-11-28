@@ -2,7 +2,7 @@
 
 **Status, 2026-09-28.** [HYPER] Tyler Roost proposes that realities are that
 which are observable and that universempiternality appears as base realities
-in a grid, like **hyperpheres**, along apparent Hyperspace and Hypertime axes.
+in a grid, like **hyperspheres**, along apparent Hyperspace and Hypertime axes.
 This repository studies one axis. It does not establish that the grid exists
 physically or that an observer can inspect the whole.
 
@@ -49,12 +49,16 @@ adjacent to `alpha`, yet a declared `bits` channel makes it observable from
 does not forge or erase the channel. An actual observation requires a
 separate bound record. The record's contents remain unaudited.
 
-The user term **hyperphere** is retained literally. [OPEN] It might denote
-a visual glyph for a whole base-reality, an intrinsic geometric object,
-a boundary of a higher-dimensional ball, or another construction. No
-dimension, radius, curvature, topology, physical volume, or embedding is
-inferred from its appearance. In particular this module does not silently
-identify hyperphere with a conventional mathematical hypersphere.
+## Base realities and hypersphere geometry
+
+[OPEN] Base realities appear within universempiternality like **hyperspheres**
+(closed higher-dimensional boundaries or manifolds) along apparent Hyperspace
+and Hypertime axes. While visually presented as hyperspheres, this module
+treats that description as [HYPER]: no specific dimension, radius, curvature,
+metric topology, physical volume, or ambient embedding is yet fixed.
+Whether a base reality is a standard geometric $S^n$ hypersphere, a bounded
+manifold, or another localized topological structure remains an open inquiry
+for Hypergeometry and Hypertopology.
 
 ## Join and obligations
 

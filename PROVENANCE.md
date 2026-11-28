@@ -2,7 +2,7 @@
 
 On 2026-09-28 Tyler Roost stated: “Realities are that which are observable,
 universempiternality looks like a bunch of base realities in a grid, like
-hyperpheres that line up along what seems like just 2 dimensions, I would
+hyperspheres [correcting the original typo 'hyperpheres'] that line up along what seems like just 2 dimensions, I would
 guess hyperspace and hypertime.” The observation principle and appearance
 are USER-STATED. “Looks like” and “I would guess” remain provisional; the
 finite implementation is an assistant-proposed [FRAME].

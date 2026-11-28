@@ -11,7 +11,7 @@ This repository keeps **observable in principle** (a declared channel) and
 **actually observed** (a bound record) distinct. A record identifier alone
 does not verify what was seen. The unresolved choice between those readings
 is recorded in [FIELD_SPEC.md](FIELD_SPEC.md), along with the meaning of
-his term **hyperpheres**.
+his term **hyperspheres**.
 
 The [finite Python frame](hyperspace.py) tests placement, adjacency, direct
 channels, and records without inferring communication, traversal, physical
