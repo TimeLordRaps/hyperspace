@@ -29,3 +29,5 @@ process isolation or automatic stuck-test stack dump. The frame, tests, and
 descriptor are [FRAME] results; the physical and native-ground claims remain
 [OPEN]. The [provenance record](PROVENANCE.md), [technical debt](TECHNICAL_DEBT.md),
 and [handoff](AGENT_HANDOFF.md) retain the unresolved boundaries.
+
+[![Sponsor TimeLordRaps](https://img.shields.io/badge/Sponsor-TimeLordRaps-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/TimeLordRaps)
